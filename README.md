@@ -17,9 +17,11 @@ Laravel 11/12, PHP 8.2+, SQLite/MySQL, Blade, Bootstrap 5 (CDN), Eloquent ORM
 
 ## Cara Menjalankan
 ```bash
-composer create-project laravel/laravel perpustakaan
-cd perpustakaan
-# salin isi folder overlay (app, database, resources, routes) ke dalam proyek, timpa file yang ada
+git clone https://github.com/octavianovilla82-gif/Perpustakaan.git
+cd Perpustakaan
+composer install
+cp .env.example .env
+php artisan key:generate
 php artisan migrate --seed
 php artisan serve
 ```
@@ -32,5 +34,5 @@ Akun demo (dari seeder):
 Catatan: file `.env` tidak diunggah ke GitHub. Salin dari `.env.example` lalu `php artisan key:generate` bila perlu.
 
 ## Anggota Kelompok
-- (Nama 1) - (NIM 1) - (Kelas)
-- (Nama 2) - (NIM 2) - (Kelas)
+- (Nama:Octaviano Vila F da Costa) - (NIM:10124477) - (Kelas:IF1)
+- (Nama:Joao Vong Tavares Soares da Silva) - (NIM:10124480) - (Kelas:IF1)
